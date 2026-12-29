@@ -1,4 +1,3 @@
-
 #include <iostream>
 using namespace std;
 
@@ -12,6 +11,11 @@ int fibonacci(int n) {
 
 int main() {
     int liczba;
+
+     if (liczba < 0) {
+        cout << "Podana liczba jest ujemna!" << endl;
+        return 0;
+    }
 
     cin >> liczba;
 

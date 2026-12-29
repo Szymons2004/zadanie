@@ -12,17 +12,16 @@ int fibonacci(int n) {
 int main() {
     int liczba;
 
+	cin>>liczba;
+
      if (liczba < 0) {
         cout << "Podana liczba jest ujemna!" << endl;
         return 0;
     }
 
-    cin >> liczba;
 
     cout << liczba << " " << fibonacci(liczba) << endl;
 
     return 0;
 }
- 
-
 
